@@ -5,7 +5,7 @@
 | Atribut              | Detail                                                  |
 | -------------------- | ------------------------------------------------------- |
 | **Versi**            | 1.1.0                                                   |
-| **Status**           | [done]                                                  |
+| **Status**           | [finish]                                                |
 | **Tanggal Dibuat**   | 2026-05-11                                              |
 | **Tanggal Direvisi** | 2026-05-11                                              |
 | **Disusun Oleh**     | Senior IT Project Manager (AI Review)                   |
