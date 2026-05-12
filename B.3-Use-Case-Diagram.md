@@ -1,4 +1,4 @@
-@startuml
+
 ' ============================================
 ' METADATA DIAGRAM
 ' ============================================
@@ -251,7 +251,7 @@ note bottom of UC_Transaksi : Otomatis menerapkan skema harga\ngrosir atau mitra
 ' | UC_Sensitif             | ✓ BR-10              | ✓ F-09: Data Finansial Sensitif | ✓ |
 ' ============================================
 
-@enduml
+
 
 ' ==========================================
 ' REFERENSI DOKUMEN:
