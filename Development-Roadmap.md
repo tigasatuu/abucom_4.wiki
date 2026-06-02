@@ -160,7 +160,7 @@ gantt
     "Fase 3: Desain Sistem & DB"        :done, f3, after f2, 60d
 
     section "Agile: Implementation"
-    "Sprint I: Fondasi Dasar"           :active, s1, 2026-09-17, 60d
+    "Sprint I: Fondasi Dasar"           :active, s1, after f3, 60d
     "Sprint II: Logika Bisnis Inti"     :s2, after s1, 90d
     "Sprint III: Integrasi Lanjutan"    :s3, after s2, 30d
 
