@@ -152,23 +152,23 @@ Berikut adalah pembagian peran anggota tim pada masing-masing fase pengembangan:
 gantt
     title AbuCom Development Roadmap Makro (12 Bulan)
     dateFormat  YYYY-MM-DD
-    
-    section Waterfall: Planning & Design
-    Fase 1: Perencanaan & Inisiasi    :done, f1, 2026-05-20, 30d
-    Fase 2: Analisis Kebutuhan        :done, f2, after f1, 30d
-    Fase 3: Desain Sistem & DB        :done, f3, after f2, 60d
 
-    section Agile: Implementation
-    Sprint I: Fondasi Dasar           :active, s1, 2026-09-17, 60d
-    Sprint II: Logika Bisnis Inti     :s2, after s1, 90d
-    Sprint III: Integrasi Lanjutan    :s3, after s2, 30d
+    section "Waterfall: Planning & Design"
+    "Fase 1: Perencanaan & Inisiasi"    :done, f1, 2026-05-20, 30d
+    "Fase 2: Analisis Kebutuhan"        :done, f2, after f1, 30d
+    "Fase 3: Desain Sistem & DB"        :done, f3, after f2, 60d
 
-    section Waterfall: QA & Deployment
-    Fase 5: Pengujian (Testing)       :t1, after s3, 30d
-    Fase 6: Deployment & Go-Live      :d1, after t1, 30d
+    section "Agile: Implementation"
+    "Sprint I: Fondasi Dasar"           :active, s1, 2026-09-17, 60d
+    "Sprint II: Logika Bisnis Inti"     :s2, after s1, 90d
+    "Sprint III: Integrasi Lanjutan"    :s3, after s2, 30d
 
-    section Maintenance
-    Fase 7: Pemeliharaan & Hypercare  :m1, after d1, 60d
+    section "Waterfall: QA & Deployment"
+    "Fase 5: Pengujian (Testing)"       :t1, after s3, 30d
+    "Fase 6: Deployment & Go-Live"      :d1, after t1, 30d
+
+    section "Maintenance"
+    "Fase 7: Pemeliharaan & Hypercare"  :m1, after d1, 60d
 ```
 
 ### 4.2. Ringkasan 8 Milestone Strategis
