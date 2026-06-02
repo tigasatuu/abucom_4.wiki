@@ -152,14 +152,14 @@ Berikut adalah pembagian peran anggota tim pada masing-masing fase pengembangan:
 gantt
     title AbuCom Development Roadmap Makro (12 Bulan)
     dateFormat  YYYY-MM-DD
-    
+
     section "Waterfall: Planning & Design"
     "Fase 1: Perencanaan & Inisiasi"    :done, f1, 2026-05-20, 30d
     "Fase 2: Analisis Kebutuhan"        :done, f2, after f1, 30d
     "Fase 3: Desain Sistem & DB"        :done, f3, after f2, 60d
 
     section "Agile: Implementation"
-    "Sprint I: Fondasi Dasar"           :active, s1, after f3, 60d
+    "Sprint I: Fondasi Dasar"           :active, s1, 2026-09-17, 60d
     "Sprint II: Logika Bisnis Inti"     :s2, after s1, 90d
     "Sprint III: Integrasi Lanjutan"    :s3, after s2, 30d
 
